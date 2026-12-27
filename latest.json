@@ -1,0 +1,9 @@
+{
+  "version": "1.0.0",
+  "notes": "Новий оверлей контрактів та рейтингу, таймери, прозорість і Ctrl+Alt+O. Автоматичні оновлення через GitHub з перевіркою SHA-256.",
+  "exe": {
+    "url": "https://raw.githubusercontent.com/marturrell/MOSBY-Rating-releases/main/v1.0.0/MOSBY%20Raiting.exe",
+    "sha256": "9ff53e712d60450857cb10468ee0e943964c8de588b028e886cb6c13be24ca4a",
+    "size": 18255711
+  }
+}

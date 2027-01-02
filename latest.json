@@ -1,9 +1,9 @@
 {
-  "version": "1.2.0",
-  "notes": "MOSBY RATING 1.2.0 — OBSIDIAN. Повністю перероблений преміальний інтерфейс: градієнтні картки, підсвічені кнопки, згладжування тексту та іконок, нові сторінки виплат і звітів. Компактний оверлей із таймерами, кольоровими статусами, рейтингом та внесенням звітів. Чотири кольори акцентів, чорна і світла теми, нова іконка Windows. Рейтинг, база, Discord і експорт TXT збережено.",
+  "version": "1.2.1",
+  "notes": "Виправлено керування статусами контрактів в оверлеї, компактний режим і оновлення списку.",
   "exe": {
-    "url": "https://raw.githubusercontent.com/marturrell/MOSBY-Rating-releases/main/v1.2.0/MOSBY%20Raiting.exe",
-    "sha256": "0f49f23c601cfacdc5a5725cd0642c13d32e6058d232ce425f1e9df9da756e46",
-    "size": 18312627
+    "url": "https://raw.githubusercontent.com/marturrell/MOSBY-Rating-releases/main/v1.2.1/MOSBY%20Raiting.exe",
+    "sha256": "79f34926d25a8ca42e2a1f08f077b3468aaf7a8266f441f8a67c1467ef716d92",
+    "size": 18315432
   }
 }
